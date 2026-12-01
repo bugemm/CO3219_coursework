@@ -1,0 +1,24 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Private keys and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local test data and backups
+story.json
+orchestrator_backup.py
+
+# Individual coursework report
+Written Report.docx
+
+# Local Python environments
+.venv/
+venv/
+
+# Editor files
+.vscode/

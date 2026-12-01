@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="zQaQAek4YZgsXozlvZ7m">
+    <mxGraphModel dx="2773" dy="1165" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="APGzocDomVKCwx8SI8uh-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="" vertex="1">
+          <mxGeometry height="200" width="710" x="-57.5" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;b&gt;Multi-Agent Storytelling System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="380" x="110" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b style=&quot;&quot;&gt;User:&lt;/b&gt;&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Submits a story prompt&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="167.5" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Orchestrator:&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Coordinates agents and approves/rejects updates&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="142.5" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Plot Agent:&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Generates next event&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="190" x="-32.5" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Character Agent:&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Develops character actions&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="190" x="202.5" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-25" edge="1" parent="1" source="APGzocDomVKCwx8SI8uh-8" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="APGzocDomVKCwx8SI8uh-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Dialogue and review Agent&lt;/b&gt;:&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Generates dialogue and checks consistency&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="190" x="437.5" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Containerised Agents&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="167.5" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Gemini API:&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Creates plot, character and dialogue content&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="600" x="-2.5" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-19" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="57.5" y="730" as="sourcePoint" />
+            <mxPoint x="57.5" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-21" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="297.5" y="730" as="sourcePoint" />
+            <mxPoint x="297.5" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-23" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="532.5" y="730" as="sourcePoint" />
+            <mxPoint x="532.5" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-24" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;entryX=0.155;entryY=-0.003;entryDx=0;entryDy=0;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;" target="APGzocDomVKCwx8SI8uh-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="54.01" y="400" as="sourcePoint" />
+            <mxPoint x="57.5" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;entryX=0.155;entryY=-0.003;entryDx=0;entryDy=0;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540.01" y="400" as="sourcePoint" />
+            <mxPoint x="540" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="47.5" y="400" as="sourcePoint" />
+            <mxPoint x="547.5" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-31" edge="1" parent="1" source="APGzocDomVKCwx8SI8uh-5" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="APGzocDomVKCwx8SI8uh-10" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297.5" y="410" />
+            </Array>
+            <mxPoint x="297.5" y="370" as="sourcePoint" />
+            <mxPoint x="325" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-32" edge="1" parent="1" source="APGzocDomVKCwx8SI8uh-4" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="APGzocDomVKCwx8SI8uh-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="210" y="260" as="sourcePoint" />
+            <mxPoint x="260" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-36" edge="1" parent="1" source="APGzocDomVKCwx8SI8uh-33" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="APGzocDomVKCwx8SI8uh-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;PostgreSQL Database:&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Stores story, version and dialogue&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="220" x="590" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="APGzocDomVKCwx8SI8uh-34" edge="1" parent="1" source="APGzocDomVKCwx8SI8uh-5" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;shape=flexArrow;fillColor=#008a00;strokeColor=#005700;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="APGzocDomVKCwx8SI8uh-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="340" as="sourcePoint" />
+            <mxPoint x="580" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

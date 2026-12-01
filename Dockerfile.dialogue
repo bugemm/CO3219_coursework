@@ -1,0 +1,12 @@
+FROM python:3.13-slim
+
+WORKDIR /app
+
+COPY dialogue_agent.py .
+COPY dialogue_service.py .
+
+RUN pip install --no-cache-dir fastapi uvicorn google-genai
+
+EXPOSE 8003
+
+CMD ["uvicorn", "dialogue_service:app", "--host", "0.0.0.0", "--port", "8003"]
