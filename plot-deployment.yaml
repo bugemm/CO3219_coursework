@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: plot-agent
+  name: plot-agent
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: plot-agent
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: plot-agent
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: story-vm-2
+      containers:
+      - image: docker.io/library/storytelling-plot:v1
+        imagePullPolicy: Never
+        name: storytelling-plot
+        env:
+        - name: GEMINI_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: gemini-api-secret
+              key: GEMINI_API_KEY
+        ports:
+        - containerPort: 8001
+        resources: {}
+status: {}

@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: dialogue-agent
+  name: dialogue-agent
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: dialogue-agent
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: dialogue-agent
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: story-vm-2
+      containers:
+      - image: docker.io/library/storytelling-dialogue:v1
+        imagePullPolicy: Never
+        name: storytelling-dialogue
+        env:
+        - name: GEMINI_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: gemini-api-secret
+              key: GEMINI_API_KEY
+        ports:
+        - containerPort: 8003
+        resources: {}
+status: {}
